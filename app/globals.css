@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply overflow-x-hidden bg-background font-sans text-base text-foreground antialiased md:text-lg;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-heading font-normal;
+  }
+
+  ::selection {
+    @apply bg-primary/20;
+  }
+}
+
+@layer components {
+  .btn-cta {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-primary px-10 py-5 text-[11px] font-bold uppercase tracking-[0.2em] text-white shadow-cta transition duration-300 hover:-translate-y-0.5 hover:bg-primary-hover focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2;
+  }
+
+  .btn-cta-light {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-white px-10 py-5 text-[11px] font-extrabold uppercase tracking-[0.2em] text-primary-deep shadow-md transition duration-300 hover:-translate-y-0.5 hover:shadow-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-primary;
+  }
+
+  .section-pad {
+    @apply px-6 py-12 md:px-16 md:py-16;
+  }
+
+  /* Organiczny kształt zdjęć, jak na elacb.pl */
+  .blob {
+    border-radius: 8% 58% 46% 10% / 8% 40% 50% 10%;
+  }
+
+  .blob-mirror {
+    border-radius: 58% 8% 10% 46% / 40% 8% 10% 50%;
+  }
+
+  .eyebrow {
+    @apply mb-6 block text-xs font-bold uppercase tracking-[0.2em] text-primary;
+  }
+}
