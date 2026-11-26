@@ -27,7 +27,7 @@ export default function Hero() {
 
       <div className="mx-auto w-full max-w-[1440px] px-6 py-12 md:px-16 md:py-16">
         <p className="mb-6 text-xs font-bold uppercase tracking-[0.2em] text-[#E3CFA6]">
-          Bezpłatne wyzwanie: Fajniejszy związek przed świętami · 30 listopada – 6 grudnia
+          Bezpłatne wyzwanie: Fajniejszy związek przed świętami · 6–12 grudnia
         </p>
         <h1
           id="hero-heading"

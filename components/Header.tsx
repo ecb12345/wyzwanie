@@ -9,7 +9,7 @@ export default function Header() {
           Ela Cwynar-Budzińska
         </a>
         <p className="hidden text-xs font-bold uppercase tracking-[0.2em] text-foreground md:block">
-          Fajniejszy związek przed świętami · 30 listopada – 6 grudnia
+          Fajniejszy związek przed świętami · 6–12 grudnia
         </p>
         <a
           href="#zapisy"

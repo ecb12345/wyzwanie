@@ -11,7 +11,7 @@ const faqs = [
   },
   {
     q: "Co, jeśli w jakiś dzień nie zdążymy?",
-    a: "Nic się nie dzieje. Wszystkie maile zostają w Twojej skrzynce. Możecie zrobić dwa ćwiczenia w weekend albo wrócić do nich po 6 grudnia, kiedy w domu zrobi się spokojniej.",
+    a: "Nic się nie dzieje. Wszystkie maile zostają w Twojej skrzynce. Możecie zrobić dwa ćwiczenia w weekend albo wrócić do nich po 12 grudnia, kiedy w domu zrobi się spokojniej.",
   },
   {
     q: "Mój partner nie lubi „rozmów o związku”. Czy to w ogóle ma sens?",

@@ -26,7 +26,7 @@ export default function Signup() {
 
         <div className="order-1 md:order-2">
           <p className="mb-4 text-xs font-bold uppercase tracking-[0.2em] text-[#E3CFA6]">
-            Wyzwanie: Fajniejszy związek przed świętami · 30 listopada – 6 grudnia
+            Wyzwanie: Fajniejszy związek przed świętami · 6–12 grudnia
           </p>
           <h2
             id="signup-heading"
@@ -35,10 +35,10 @@ export default function Signup() {
             Te święta mogą być <em>o Was</em>, a nie tylko o karpiu i prezentach
           </h2>
           <p className="mt-8 max-w-xl leading-relaxed text-[#FDF9F2]/90">
-            Przed Wami tydzień dla związku — od 30 listopada do 6 grudnia
-            będziesz otrzymywać na maila ćwiczenia dla par: rozmowę albo wspólną
+            Przed Wami tydzień dla związku — od 6 do 12 grudnia będziesz
+            otrzymywać na maila ćwiczenia dla par: rozmowę albo wspólną
             aktywność, które pomogą Wam po prostu pobyć razem w przedświątecznym
-            zamieszaniu. Startujemy 30 listopada. Wpisz swoje dane, a pierwsze
+            zamieszaniu. Startujemy 6 grudnia. Wpisz swoje dane, a pierwsze
             ćwiczenie trafi prosto do Twojej skrzynki.
           </p>
         </div>

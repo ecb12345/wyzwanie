@@ -5,7 +5,7 @@ const steps = [
   },
   {
     title: "Codziennie rano odbierasz jedną wiadomość",
-    text: "Od 30 listopada do 6 grudnia, przez cały tydzień dla związku, na Twoją skrzynkę wpada jedno ćwiczenie dla par: rozmowa albo wspólna aktywność.",
+    text: "Od 6 do 12 grudnia, przez cały tydzień dla związku, na Twoją skrzynkę wpada jedno ćwiczenie dla par: rozmowa albo wspólna aktywność.",
   },
   {
     title: "Rozmawiacie wtedy, kiedy macie chwilę",

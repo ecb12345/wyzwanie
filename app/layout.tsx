@@ -18,9 +18,9 @@ const newsreader = Newsreader({
 
 export const metadata: Metadata = {
   title:
-    "Fajniejszy związek przed świętami · Bezpłatne wyzwanie dla par (30 listopada – 6 grudnia) | Ela Cwynar-Budzińska",
+    "Fajniejszy związek przed świętami · Bezpłatne wyzwanie dla par (6–12 grudnia) | Ela Cwynar-Budzińska",
   description:
-    "Fajniejszy związek przed świętami — tydzień dla związku (30 listopada – 6 grudnia). Ćwiczenia dla par na maila: rozmowa albo wspólna aktywność, żeby przed świętami został czas na Was dwoje.",
+    "Fajniejszy związek przed świętami — tydzień dla związku (6–12 grudnia). Ćwiczenia dla par na maila: rozmowa albo wspólna aktywność, żeby przed świętami został czas na Was dwoje.",
 };
 
 export default function RootLayout({

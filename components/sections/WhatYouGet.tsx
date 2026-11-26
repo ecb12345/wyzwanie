@@ -36,9 +36,8 @@ export default function WhatYouGet() {
               <em className="text-primary">tydzień dla związku</em>
             </h2>
             <p className="mt-6 leading-relaxed text-muted">
-              Od 30 listopada do 6 grudnia codziennie dostaniesz na maila jedno
-              ćwiczenie dla par: gotowy scenariusz rozmowy albo wspólną
-              aktywność.
+              Od 6 do 12 grudnia codziennie dostaniesz na maila jedno ćwiczenie
+              dla par: gotowy scenariusz rozmowy albo wspólną aktywność.
             </p>
           </div>
 
