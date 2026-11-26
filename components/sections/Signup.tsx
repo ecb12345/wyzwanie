@@ -32,7 +32,7 @@ export default function Signup() {
             id="signup-heading"
             className="text-4xl leading-tight"
           >
-            Te święta mogą być <em>o Was</em>, a nie tylko o karpiu i prezentach
+            Zróbcie sobie najlepszy prezent — <em>tydzień tylko dla Was</em>
           </h2>
           <p className="mt-8 max-w-xl leading-relaxed text-[#FDF9F2]/90">
             Przed Wami tydzień dla związku — od 6 do 12 grudnia będziesz
