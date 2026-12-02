@@ -1,4 +1,6 @@
 import Image from "next/image";
+import Countdown from "@/components/Countdown";
+import SignupForm from "@/components/SignupForm";
 
 export default function Signup() {
   return (
@@ -19,27 +21,28 @@ export default function Signup() {
         aria-hidden
       />
 
-      <div className="mx-auto grid max-w-[1200px] items-center gap-12 px-6 py-12 md:grid-cols-2 md:gap-16 md:px-16 md:py-16">
+      <div className="mx-auto grid max-w-[1200px] items-center gap-8 px-6 py-10 md:grid-cols-2 md:gap-12 md:px-16 md:py-12">
         <div className="order-2 md:order-1">
-          <div className="ml-embedded" data-form="YN9x5c"></div>
+          <SignupForm variant="card" />
         </div>
 
         <div className="order-1 md:order-2">
-          <p className="mb-4 text-xs font-bold uppercase tracking-[0.2em] text-[#E3CFA6]">
-            Wyzwanie: Fajniejszy związek przed świętami · 6–12 grudnia
-          </p>
-          <h2
-            id="signup-heading"
-            className="text-4xl leading-tight"
-          >
-            Zróbcie sobie najlepszy prezent — <em>tydzień tylko dla Was</em>
+          <div className="mb-3 flex flex-wrap items-center gap-2.5">
+            <Countdown />
+            <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#E3CFA6]">
+              6–12 grudnia
+            </p>
+          </div>
+          <h2 id="signup-heading" className="text-4xl leading-tight">
+            Zróbcie sobie <em>najlepszy prezent</em>
           </h2>
-          <p className="mt-8 max-w-xl leading-relaxed text-[#FDF9F2]/90">
+          <p className="mt-3 max-w-xl leading-snug text-[#FDF9F2]/90">
             Przed Wami tydzień dla związku — od 6 do 12 grudnia będziesz
             otrzymywać na maila ćwiczenia dla par: rozmowę albo wspólną
             aktywność, które pomogą Wam po prostu pobyć razem w przedświątecznym
-            zamieszaniu. Startujemy 6 grudnia. Wpisz swoje dane, a pierwsze
-            ćwiczenie trafi prosto do Twojej skrzynki.
+            zamieszaniu. Startujemy w niedzielę 6 grudnia, a zapisy przyjmuję do
+            soboty. Wpisz swój e-mail, a pierwsze ćwiczenie trafi prosto do
+            Twojej skrzynki.
           </p>
         </div>
       </div>

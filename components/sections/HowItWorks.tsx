@@ -1,7 +1,7 @@
 const steps = [
   {
     title: "Zapisujesz się na listę",
-    text: "Wpisujesz poniżej swoje imię i adres e-mail. To wystarczy, żeby zająć miejsce.",
+    text: "Wpisujesz swój adres e-mail. To wystarczy, żeby zająć miejsce.",
   },
   {
     title: "Codziennie rano odbierasz jedną wiadomość",
@@ -17,9 +17,9 @@ export default function HowItWorks() {
   return (
     <section
       aria-labelledby="how-heading"
-      className="px-6 py-10 md:px-16 md:py-12"
+      className="px-6 py-6 md:px-16 md:py-8"
     >
-      <div className="relative mx-auto max-w-5xl overflow-hidden rounded-[3rem] bg-primary p-10 text-white shadow-2xl lg:p-16">
+      <div className="relative mx-auto max-w-5xl overflow-hidden rounded-[2.5rem] bg-primary p-8 text-white shadow-2xl lg:p-11">
         <div
           className="pointer-events-none absolute right-0 top-0 -translate-y-1/4 translate-x-1/4 opacity-10"
           aria-hidden
@@ -44,17 +44,17 @@ export default function HowItWorks() {
           Jak wygląda <em>udział w wyzwaniu?</em>
         </h2>
 
-        <ol className="relative mt-12 grid gap-10 md:grid-cols-3 md:gap-8">
+        <ol className="relative mt-7 grid gap-6 md:grid-cols-3 md:gap-6">
           {steps.map((s, i) => (
             <li key={s.title}>
               <span
-                className="font-heading text-7xl italic leading-none text-white/90"
+                className="font-heading text-6xl italic leading-none text-white/90"
                 aria-hidden
               >
                 {i + 1}
               </span>
-              <h3 className="mt-3 text-2xl leading-snug text-white">{s.title}</h3>
-              <p className="mt-3 leading-relaxed text-pink-100">{s.text}</p>
+              <h3 className="mt-1.5 text-2xl leading-tight text-white">{s.title}</h3>
+              <p className="mt-1.5 leading-snug text-pink-100">{s.text}</p>
             </li>
           ))}
         </ol>

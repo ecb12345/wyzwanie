@@ -24,17 +24,17 @@ const links = [
 
 export default function Footer() {
   return (
-    <footer className="border-t border-black/5 bg-surface px-6 py-12 md:px-16">
+    <footer className="border-t border-black/5 bg-surface px-6 pt-8 pb-24 md:px-16 md:py-8">
       <div className="mx-auto max-w-[1440px]">
-        <div className="flex flex-col gap-8 md:flex-row md:items-start md:justify-between">
+        <div className="flex flex-col gap-6 md:flex-row md:items-start md:justify-between">
           <div className="max-w-md">
             <h2 className="font-heading text-3xl">Ela Cwynar-Budzińska</h2>
-            <p className="mt-4 text-sm leading-relaxed text-muted">
+            <p className="mt-2.5 text-sm leading-snug text-muted">
               Pomagam ludziom odzyskać głos w relacjach, budować asertywność i
               rozwiązywać konflikty za pomocą empatii. Komunikacja to sztuka,
               której możesz się nauczyć.
             </p>
-            <ul className="mt-6 flex gap-4">
+            <ul className="mt-4 flex gap-4">
               {socials.map((s) => (
                 <li key={s.label}>
                   <a

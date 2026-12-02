@@ -6,8 +6,8 @@ export default function AboutMe() {
       aria-labelledby="about-heading"
       className="section-pad bg-surface"
     >
-      <div className="mx-auto grid max-w-[1200px] items-center gap-12 md:grid-cols-[0.9fr_1.1fr] lg:gap-20">
-        <div className="relative mx-auto aspect-[4/5] w-full max-w-md">
+      <div className="mx-auto grid max-w-[1200px] items-center gap-8 md:grid-cols-[0.85fr_1.15fr] lg:gap-12">
+        <div className="relative mx-auto aspect-[4/5] w-full max-w-sm">
           <Image
             src="/ela.jpg"
             alt="Ela Cwynar-Budzińska"
@@ -24,7 +24,7 @@ export default function AboutMe() {
           >
             Kto przygotował <em className="text-primary">to wyzwanie?</em>
           </h2>
-          <div className="mt-8 space-y-5 leading-relaxed text-muted">
+          <div className="mt-4 space-y-2.5 leading-snug text-muted">
             <p>
               Nazywam się Ela Cwynar-Budzińska, a w sieci znajdziesz mnie jako{" "}
               <a

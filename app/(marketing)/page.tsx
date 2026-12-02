@@ -9,10 +9,12 @@ import Testimonials from "@/components/sections/Testimonials";
 import WhatYouGet from "@/components/sections/WhatYouGet";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
+import MobileStickyBar from "@/components/MobileStickyBar";
+import { SignupModalProvider } from "@/components/SignupModalContext";
 
 export default function HomePage() {
   return (
-    <>
+    <SignupModalProvider>
       <Header />
       <main>
         <Hero />
@@ -26,6 +28,7 @@ export default function HomePage() {
         <Signup />
       </main>
       <Footer />
-    </>
+      <MobileStickyBar />
+    </SignupModalProvider>
   );
 }

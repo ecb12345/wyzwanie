@@ -27,13 +27,13 @@ export default function ForWhom() {
           Sprawdź, czy to wyzwanie <em className="text-primary">jest dla Was</em>
         </h2>
 
-        <div className="mt-14 grid gap-8 lg:grid-cols-[1.3fr_1fr]">
-          <div className="rounded-2xl bg-white p-8 shadow-sm md:p-10">
-            <h3 className="text-2xl">To wyzwanie pomoże Wam, jeśli:</h3>
-            <ul className="mt-6 space-y-5">
+        <div className="mt-8 grid gap-6 lg:grid-cols-[1.3fr_1fr]">
+          <div className="rounded-2xl bg-white p-6 shadow-sm md:p-8">
+            <h3 className="text-2xl leading-tight">To wyzwanie pomoże Wam, jeśli:</h3>
+            <ul className="mt-3.5 space-y-2">
               {yes.map((t) => (
-                <li key={t} className="flex items-start gap-4 leading-relaxed text-muted">
-                  <span className="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary text-white">
+                <li key={t} className="flex items-start gap-3 leading-snug text-muted">
+                  <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary text-white">
                     <Check className="h-4 w-4" aria-hidden />
                   </span>
                   {t}
@@ -42,12 +42,12 @@ export default function ForWhom() {
             </ul>
           </div>
 
-          <div className="rounded-2xl border border-black/10 p-8 md:p-10">
-            <h3 className="text-2xl">To wyzwanie NIE jest dla Was, jeśli:</h3>
-            <ul className="mt-6 space-y-5">
+          <div className="rounded-2xl border border-black/10 p-6 md:p-8">
+            <h3 className="text-2xl leading-tight">To wyzwanie NIE jest dla Was, jeśli:</h3>
+            <ul className="mt-3.5 space-y-2">
               {no.map((t) => (
-                <li key={t} className="flex items-start gap-4 leading-relaxed text-muted">
-                  <span className="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-foreground/80 text-white">
+                <li key={t} className="flex items-start gap-3 leading-snug text-muted">
+                  <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-foreground/80 text-white">
                     <X className="h-4 w-4" aria-hidden />
                   </span>
                   {t}

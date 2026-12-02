@@ -38,11 +38,11 @@ export default function FAQ() {
           Pytania <em className="text-primary">i odpowiedzi</em>
         </h2>
 
-        <div className="mt-12 space-y-3">
+        <div className="mt-7 space-y-2.5">
           {faqs.map((f) => (
             <details
               key={f.q}
-              className="group rounded-2xl border border-black/5 bg-white p-6 open:shadow-card"
+              className="group rounded-2xl border border-black/5 bg-white px-5 py-4 open:shadow-card"
             >
               <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-bold [&::-webkit-details-marker]:hidden">
                 {f.q}
@@ -51,7 +51,7 @@ export default function FAQ() {
                   aria-hidden
                 />
               </summary>
-              <p className="mt-4 leading-relaxed text-muted">{f.a}</p>
+              <p className="mt-2 leading-snug text-muted">{f.a}</p>
             </details>
           ))}
         </div>

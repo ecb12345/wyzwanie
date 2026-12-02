@@ -1,4 +1,5 @@
 import Reveal from "@/components/Reveal";
+import { SectionCTA } from "@/components/SignupModalContext";
 
 export default function Problem() {
   return (
@@ -16,13 +17,13 @@ export default function Problem() {
             <em className="text-primary">dwuosobowy dział logistyki</em>
           </h2>
 
-          <div className="mt-10 space-y-6 leading-relaxed text-muted">
+          <div className="mt-5 space-y-2.5 leading-snug text-muted">
             <p>
               Wtorek, 21:40. Dzieci wreszcie śpią. On scroluje telefon na
               kanapie, Ty odhaczasz w głowie listę to do.
             </p>
 
-            <div className="space-y-1 italic text-foreground">
+            <div className="space-y-0.5 italic text-foreground">
               <p>— Kochanie, zamówiłeś to, o co prosiłam?</p>
               <p>— Jutro rano ogarnę.</p>
             </div>
@@ -37,16 +38,13 @@ export default function Problem() {
               A potem siadacie do wigilijnego stołu zmęczeni, trochę obok
               siebie, z poczuciem, że znowu gdzieś uciekła bliskość.
             </p>
-            <p className="font-semibold text-foreground">
-              To wyzwanie daje Wam bezpieczny pretekst: konkretne pytania i
-              proste zadania, które pomagają zacząć spokojną rozmowę bez
-              wielkich przygotowań i bez napięcia.
-            </p>
-            <p className="pt-4 text-center font-heading text-3xl leading-tight text-foreground md:text-4xl">
+            <p className="pt-2 text-center font-heading text-3xl leading-tight text-foreground md:text-4xl">
               Te święta mogą być <em className="text-primary">o Was</em>, a nie
               tylko o karpiu i prezentach
             </p>
           </div>
+
+          <SectionCTA />
         </Reveal>
       </div>
     </section>
